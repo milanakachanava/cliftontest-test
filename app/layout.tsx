@@ -2,22 +2,22 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin", "cyrillic"] });
-const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin", "cyrillic"] });
+const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Human Operating System — beta-тест",
-  description: "48 ситуаций и 12 авторских шкал, чтобы увидеть свой естественный способ думать, действовать и быть с людьми.",
+  title: "Human Operating System (Beta)",
+  description: "Explore how you naturally think, act, and connect with others through 48 everyday situations and 12 original scales.",
   openGraph: {
-    title: "Human Operating System — beta-тест",
-    description: "Узнайте свой ведущий профиль: 48 жизненных ситуаций, 12 авторских шкал и персональная расшифровка.",
+    title: "Human Operating System (Beta)",
+    description: "Answer 48 questions about everyday situations to get a personal profile across 12 original scales.",
     type: "website",
-    locale: "ru_RU",
+    locale: "en_US",
   },
   twitter: {
     card: "summary",
-    title: "Human Operating System — beta-тест",
-    description: "48 ситуаций. 12 шкал. Ваша персональная карта сильных сторон.",
+    title: "Human Operating System (Beta)",
+    description: "Explore your strengths and blind spots with 48 everyday situations and 12 scales.",
   },
 };
 
@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="ru">
+    <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>{children}</body>
     </html>
   );

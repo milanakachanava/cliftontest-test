@@ -1,37 +1,36 @@
-# Human Operating System — beta
+# Human Operating System (Beta)
 
-Авторский веб-тест из 48 жизненных ситуаций. После прохождения пользователь получает персональный профиль по 12 шкалам, проценты, сильные стороны и возможные слепые зоны.
+A self-reflection test built around 48 everyday situations. After answering the questions, you get a personal profile with scores across 12 original scales, a summary of your strengths, and possible blind spots.
 
-**Рабочая версия:** https://human-operating-system-beta.millie-mk5.chatgpt.site
+[Take the test](https://cliftontest-test.vercel.app/)
 
-## Возможности
+## What’s included
 
-- один вопрос и четыре варианта ответа на экране;
-- прогресс-бар и навигация назад/вперёд;
-- сохранение прогресса на устройстве;
-- итоговый профиль по 12 авторским шкалам;
-- Top 5, сильные стороны и слепые зоны;
-- копирование результата и отправка ссылки;
-- адаптивный интерфейс для телефона и компьютера.
+- One question and four answer choices per screen
+- A progress bar and back and next buttons
+- Progress saved in your browser
+- Results across all 12 scales, with a top-five ranking and a summary of strengths and blind spots
+- Options to copy your results and share the test link
+- A responsive layout for phones and computers
 
-Модель, формулировки и подсчёт разработаны самостоятельно. Проект не использует вопросы, названия тем или алгоритмы Gallup/CliftonStrengths и не является клинически либо психометрически валидированным тестом.
+The questions, scales, and scoring are original. This beta is intended for self-reflection. It has not been clinically or psychometrically validated.
 
-## Локальный запуск
+## Run locally
 
-Требуется Node.js 22.13 или новее.
-
-```bash
-npm install
-npm run dev
-```
-
-Затем откройте http://localhost:3000.
-
-## Проверка
+Requires Node.js 22.13 or later and pnpm.
 
 ```bash
-npm run build
-npm test
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-Основной интерфейс, вопросы и расчёт профиля находятся в `app/page.tsx`, стили — в `app/globals.css`.
+Open [the local app](http://localhost:3000).
+
+## Checks
+
+```bash
+pnpm test
+pnpm build
+```
+
+The interface, questions, and scoring are in `app/page.tsx`. Styles are in `app/globals.css`.
